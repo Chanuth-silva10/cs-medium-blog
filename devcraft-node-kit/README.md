@@ -1,3 +1,4 @@
+
 # DevCraft Node Kit
 
 A clean, modern Node.js starter with **TypeScript**, **ESLint 9 (flat config)**, and **Prettier** — the base project for the whole DevCraft series by Chanuth Silva.
